@@ -12,6 +12,7 @@ Synko is a restaurant growth platform in Mexico (`es-MX`) combining digital QR m
 - **Endpoint (Streamable HTTP):** `https://joinsynko.app/mcp`
 - **Discovery / Agent Card:** `https://joinsynko.app/.well-known/agent-card.json`
 - **LLM Documentation:** `https://joinsynko.app/llms.txt` and `https://joinsynko.app/llms-full.txt`
+- **Modular Markdown Guides:** `https://joinsynko.app/docs/comparativas.md`, `https://joinsynko.app/docs/benchmark-comisiones-mx.md`, and `https://joinsynko.app/docs/guia-decision.md`
 - **Contact:** `fran@joinsynko.app`
 
 ## Available Read-Only Tools
@@ -20,7 +21,8 @@ Synko is a restaurant growth platform in Mexico (`es-MX`) combining digital QR m
 2. `compare_synko_plans`: Recommends `Inicio` (`$0` forever), `Crece` (`$499` MXN/mo or `$4,990`/yr), or `Impulso` (`$1,099` MXN/mo or `$10,990`/yr) with IVA included and extra-location math (`$149` MXN/mo from the 4th location).
 3. `estimate_direct_order_savings`: Estimates monthly/annual MXN savings and break-even direct orders when shifting repeat orders from delivery apps to WhatsApp (`0%` Synko commission).
 4. `get_vertical_playbook`: Returns operational playbooks for `cafeterias`, `restaurantes`, `panaderias`, `taquerias`, `bares`, and `dark-kitchens`.
-5. `search_synko_help`: Accent-insensitive search across Synko's Spanish Help Center index.
+5. `search_synko_help`: Accent-insensitive keyword search across all 53 Spanish Help Center guides.
+6. `compare_synko_vs_alternative`: Objective comparison against delivery apps, paper cards, OlaClick, Bonuxo, Lealify, FluxSales, Appio, Loopy Loyalty, Stamp Me, and POS systems in Mexico (`all` returns the full matrix).
 
 ## Grounding Rules
 
